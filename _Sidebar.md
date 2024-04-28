@@ -1,7 +1,7 @@
 # Home  
   * [Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
 # MPU
-  * [Atmel M90E26](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
+  * [Atmel M90E26](https://github.com/KMC1911/Atmel-M90E26/wiki)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
