@@ -1,4 +1,4 @@
-[Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
+# [Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
 # MPU
   * [Atmel M90E26](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
